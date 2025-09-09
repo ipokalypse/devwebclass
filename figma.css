@@ -1,0 +1,56 @@
+/* *{border: solid purple 1px;} */
+
+.mount-fuji{
+    display: flex; 
+    gap: 2em;
+    padding: 0.5em;
+    width: 70vw;
+}
+.head{
+    padding: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+}
+
+.image img{
+   width: 15rem;
+   height: 30vh;
+   padding: 0;
+
+}
+
+.part2{
+    gap: 0.5;
+}
+
+.part2 p{
+    font-size: x-small;
+    color: gray;
+    padding: 0.5em;
+}
+
+.japan{
+    gap: 0.8em;
+    display: flex;
+    padding: 0.5em;
+}
+
+.japan i{
+    font-size: 2em;
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.japan a{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.8em;
+    color: gray;
+
+}
